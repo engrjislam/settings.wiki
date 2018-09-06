@@ -4,11 +4,11 @@ There may have a possibility to forget the list of dependencies that were requir
 
 Table of contents
 -----------------
-* [Getting started!!](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#initial-setup)
-* [Installation](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#initial-setup)
-* [Usage](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#initial-setup)
-* [References](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#initial-setup)
-* [Conclusion](Conclusion)
+* [Getting started!!](https://github.com/engrjislam/settings/wiki/Python-project's-requirements.txt#getting-started)
+* [Installation](https://github.com/engrjislam/settings/wiki/Python-project's-requirements.txt#installation)
+* [Usage](https://github.com/engrjislam/settings/wiki/Python-project's-requirements.txt#usage)
+* [References](https://github.com/engrjislam/settings/wiki/Python-project's-requirements.txt#references)
+* [Conclusion](https://github.com/engrjislam/settings/wiki/Python-project's-requirements.txt#conclusion)
 
 Getting started!!
 -----------------
@@ -38,6 +38,13 @@ If you have a `requirements.txt` file already into the project directory you can
     pipreqs --force .
 
 I hope you can see `requirement.txt` is created by `pipreqs` successfully. 
+
+References
+----------
+1. [Stackoverflow](https://stackoverflow.com/questions/32390291/pip-freeze-for-only-project-requirements)
+2. [Github](https://github.com/bndr/pipreqs)
+3. [IdiotInside](https://www.idiotinside.com/2015/05/10/python-auto-generate-requirements-txt/)
+4. [RealPython](https://realpython.com/flask-by-example-part-1-project-setup/)
 
 Conclusion
 ----------
