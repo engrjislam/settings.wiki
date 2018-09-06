@@ -1,6 +1,6 @@
 # How to list python project's requirements?
 
-There may have prosibility to forget the list of dependencies that were required and used for a specefic python project during the development phase. You can check all the installed packages by `pip freeze` command. There are some problems with this `pip freeze` command. You will find the reasons, [Why not pip freeze?](https://github.com/bndr/pipreqs/blob/master/README.rst#why-not-pip-freeze)
+There may have a possibility to forget the list of dependencies that were required and used for a specific python project during the development phase. You can check all the installed packages by `pip freeze` command. There are some problems with this `pip freeze` command. You will find the reasons, [Why not pip freeze?](https://github.com/bndr/pipreqs/blob/master/README.rst#why-not-pip-freeze)
 
 ## Getting started!!
 You can list those requirements by `pipreqs` to `requirements.txt` for any specific project. So let's get started!
@@ -24,7 +24,7 @@ Now let's make a `requirements.txt` file that will list a python project's requi
     cd path/to/project
     pipreqs .
 
-If you have a `requirement.txt` file already into the project directory you can of course regenerate this by `--force`
+If you have a `requirements.txt` file already into the project directory you can, of course, regenerate this by `--force`
 
     pipreqs --force .
 
@@ -32,7 +32,7 @@ I hope you can see `requirement.txt` is created by `pipreqs` successfully.
 
 Conclusion
 ----------
-A proverb goes that _**Knowledge is power**_. I always warmly welcome you to share your knowledge with me and others to make things easy and better enough to unsderstand and implement as it should be. Please let me know if you find anything worng with this simple but essential step for me as well as others.
+A proverb goes that _**Knowledge is power**_. I always warmly welcome you to share your knowledge with me and others to make things easy and better enough to understand and implement as it should be. Please let me know if you find anything wrong with this simple but essential step for me as well as others.
 
 ***
 
