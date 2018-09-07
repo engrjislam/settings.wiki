@@ -31,6 +31,9 @@ Usage
 Now let's make a `requirements.txt` file that will list a python project's requirements/dependencies of course along with the version. 
 
     cd path/to/project
+
+If you do not have any `requirements.txt` file into the project directory then just run the following command
+
     pipreqs .
 
 If you have a `requirements.txt` file already into the project directory you can, of course, regenerate this by `--force`
