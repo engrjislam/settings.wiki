@@ -37,7 +37,7 @@ If you have a `requirements.txt` file already into the project directory you can
 
     pipreqs --force .
 
-I hope you can see `requirement.txt` is created by `pipreqs` successfully. 
+I hope you can see `requirements.txt` is created by `pipreqs` successfully. 
 
 References
 ----------
