@@ -10,9 +10,6 @@ This repository contains the environment setting as a primary requirement to run
 - [Databases](https://github.com/engrjislam/settings/wiki)
 - [Miscellaneous](https://github.com/engrjislam/settings/wiki)
 
-## Databases
-* [Generating dummy data](https://github.com/engrjislam/multidbspring/wiki/Db-preparation#dummy-data-insertion)
-
 ## Miscellaneous
 * [How to setting up your DNS?](https://github.com/engrjislam/multidbspring/wiki/DNS-preparation)
 
