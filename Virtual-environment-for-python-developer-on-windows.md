@@ -13,7 +13,7 @@ Table of Contents
 - [List of prerequisites](https://github.com/engrjislam/settings/wiki/Virtual-environment-for-python-developer-on-windows#list-of-prerequisites)
 - [Creating a virtual environment](https://github.com/engrjislam/settings/wiki/Virtual-environment-for-python-developer-on-windows#creating-a-virtual-environment)
 - [Activating a virtual environment](https://github.com/engrjislam/settings/wiki/Virtual-environment-for-python-developer-on-windows#activating-a-virtual-environment)
-- [Deactivating a virtual environment](https://github.com/engrjislam/settings/wiki/Virtual-environment-for-python-developer-on-windows#deacvating-a-virtual-environment)
+- [Deactivating a virtual environment](https://github.com/engrjislam/settings/wiki/Virtual-environment-for-python-developer-on-windows#deactivating-a-virtual-environment)
 
 List of prerequisites
 ----------------------
