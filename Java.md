@@ -1,4 +1,4 @@
-# Welcome to JAVA setings page!
+# Welcome to JAVA settings!
 You can find everything here most likely related to **_`JAVA`_** technology as experienced during the development. No more talk and let's get started.
 
 Table of contents
