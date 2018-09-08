@@ -4,3 +4,4 @@ You can find everything here most **_`MISCELLANEOUS `_** which is not any specif
 Table of contents
 -----------------
 * [DNS-preparation](https://github.com/engrjislam/multidbspring/wiki/DNS-preparation)
+* [GIT Setting](https://github.com/engrjislam/pythonflask/wiki/Python-Flask-web-application#git-setting)
