@@ -1,0 +1,6 @@
+# Welcome to MISCELLANEOUS settings!
+You can find everything here most **_`MISCELLANEOUS `_** which is not any specific technology but would be great to know as a software developer. No more talk and let's get started.
+
+Table of contents
+-----------------
+* [DNS-preparation](https://github.com/engrjislam/multidbspring/wiki/DNS-preparation)
