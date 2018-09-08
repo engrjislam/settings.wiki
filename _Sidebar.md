@@ -1,3 +1,4 @@
+- [Home](https://github.com/engrjislam/settings/wiki) 
 - [Python](https://github.com/engrjislam/settings/wiki/Python) 
 - [Java](https://github.com/engrjislam/settings/wiki/Java) 
 - [Scala](https://github.com/engrjislam/settings/wiki) 
