@@ -7,7 +7,7 @@ You may get errors that your machine do not know about the **_`pip`_** command. 
 
 Table of contents
 -----------------
-- [Prerequisites](https://github.com/engrjislam/settings/wiki/Pip-Installation#rerequisites)
+- [Prerequisites](https://github.com/engrjislam/settings/wiki/Pip-Installation#prerequisites)
 - [pip installation](https://github.com/engrjislam/settings/wiki/Pip-Installation#pip-installation)
 - [Example](https://github.com/engrjislam/settings/wiki/Pip-Installation#example)
 - [References](https://github.com/engrjislam/settings/wiki/Pip-Installation#references)
