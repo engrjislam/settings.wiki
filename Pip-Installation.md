@@ -7,10 +7,10 @@ You may get errors that your machine do not know about the **_`pip`_** command. 
 
 Table of contents
 -----------------
-- Prerequisites
-- pip installation
-- Example
-- References
+- [Prerequisites](https://github.com/engrjislam/settings/wiki/Pip-Installation#rerequisites)
+- [pip installation](https://github.com/engrjislam/settings/wiki/Pip-Installation#pip-installation)
+- [Example](https://github.com/engrjislam/settings/wiki/Pip-Installation#example)
+- [References](https://github.com/engrjislam/settings/wiki/Pip-Installation#references)
 
 Prerequisites
 -------------
@@ -20,7 +20,11 @@ I hope you do have
 
 pip installation
 ----------------
-First of all you need to [download pip file](https://bootstrap.pypa.io/get-pip.py). Now do --
+Make sure **_`python`_** has been installed in your system. How do you do that? Well do --
+
+    python --version
+ 
+First of all, you need to [download pip file](https://bootstrap.pypa.io/get-pip.py). Now do --
 
     cd path/to/<location of get-pip.py>
     python get-pip.py
