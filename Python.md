@@ -7,3 +7,4 @@ Table of contents
 * [How to create a virtual environment for python developer on windows?](https://github.com/engrjislam/settings/wiki/Virtual-environment-for-python-developer-on-windows)
 * [Python Flask web application](https://github.com/engrjislam/pythonflask/wiki)
 * [Pip Installation](https://github.com/engrjislam/settings/wiki/Pip-Installation)
+* [Deloying Python Flask Web App in Heroku](https://github.com/engrjislam/pythonflaskheroku/wiki/Deploying-python-web-application)
