@@ -5,3 +5,7 @@ Table of contents
 -----------------
 * [DNS-preparation](https://github.com/engrjislam/multidbspring/wiki/DNS-preparation)
 * [GIT Setting](https://github.com/engrjislam/pythonflask/wiki/Python-Flask-web-application#git-setting)
+* Heroku
+  - [Deloying Python Flask Web App in Heroku](https://github.com/engrjislam/pythonflaskheroku/wiki/Deploying-python-web-application)
+  - [Working with multi-branch in heroku](https://github.com/engrjislam/pythonflaskheroku/wiki/Working-with-multi-branch-in-heroku)
+  - [Aligning remote repositories along with local's](https://github.com/engrjislam/pythonflaskheroku/wiki/Aligning-remote-repositories-along-with-local's)
