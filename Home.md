@@ -8,6 +8,6 @@ This repository contains the environment setting as a primary requirement to run
 - [Node](https://github.com/engrjislam/settings/wiki)
 - [Framework](https://github.com/engrjislam/settings/wiki)
 - [Databases](https://github.com/engrjislam/settings/wiki/Databases)
-- [Miscellaneous](https://github.com/engrjislam/settings/wiki)
+- [Miscellaneous](https://github.com/engrjislam/settings/wiki/Miscellaneous)
 
 
