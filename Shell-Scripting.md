@@ -38,19 +38,19 @@ Now put following to **_settings.sh_** --
 '
 
 # variables
-username="$(whoami)"
-script="$0"
+username="maxpain"
+script="/etc/profile.d/settings"
 
-echo "----------------------------------------------------------------"
+echo "-----------------------------------------------------------"
 echo "Loading $username's settings from $script ..."
-echo "----------------------------------------------------------------"
+echo "-----------------------------------------------------------"
 ```
 Here --
 
 - **_#_** = holds a single line command
 - : ' ' = multiline comments -- there is need of a space between : and '. all in ' and ' are multiline comments
-- username = a variable that holds the output of `whoami` command (print the owner of the compputer)
-- script = associate path of the file
+- username = the owner of the computer
+- script = path of the file
 - echo = used to print something on the terminal window
 
 Now save and close the window **_settings.sh_** file.
