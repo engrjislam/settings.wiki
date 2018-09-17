@@ -6,7 +6,7 @@ Table of contents
 - [Prerequisites](https://github.com/engrjislam/settings/wiki/Shell-Scripting#prerequisites)
 - [Creating shell file](https://github.com/engrjislam/settings/wiki/Shell-Scripting#creating-shell-file)
 - [Executing shell file](https://github.com/engrjislam/settings/wiki/Shell-Scripting#executing-shell-file)
-- [References](https://github.com/engrjislam/settings/wiki/Shell-Scripting#references)
+- [Referances](https://github.com/engrjislam/settings/wiki/Shell-Scripting#referances)
 
 Prerequisites
 -------------
