@@ -59,9 +59,9 @@ Executing shell file
 --------------------
 Now let's make **_settings.sh_** executable for current user by --
 ```
-sudo +755 /ect/profile.d/setting.sh
+sudo chmod +755 /ect/profile.d/setting.sh
 or 
-sudo +x /etc/profile.d/setting.sh
+sudo chmod +x /etc/profile.d/setting.sh
 ```
 Execution can be done in manys --
 
