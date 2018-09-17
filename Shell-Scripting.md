@@ -85,7 +85,7 @@ sudo subl ~/.bashrc
 - Now append following lines of code to **_~/.bashrc_** --
 ```
 # execute user's settings
-/etc/profile.d/settings.sh
+source /etc/profile.d/settings.sh
 ```
 Now logout and login to you Unix (in my case Linux). A new terminal shows following output at top of the window like where ```<username>``` is the real username of your unix pc --
 ```
