@@ -3,9 +3,10 @@ Shell is a power scripting language supported in most modern operating languages
 
 Table of contents
 -----------------
-- Prerequisites
-- Creating shell file
-- Executing shell file
+- [Prerequisites](https://github.com/engrjislam/settings/wiki/Shell-Scripting#prerequisites)
+- [Creating shell file](https://github.com/engrjislam/settings/wiki/Shell-Scripting#creating-shell-file)
+- [Executing shell file](https://github.com/engrjislam/settings/wiki/Shell-Scripting#executing-shell-file)
+- [References](https://github.com/engrjislam/settings/wiki/Shell-Scripting#references)
 
 Prerequisites
 -------------
@@ -94,9 +95,10 @@ Loading <username>'s settings from /etc/profile.d/settings.sh ...
 ``` 
 Referances
 ----------
-- [ronniegnr's blog](http://www.ronniegnr.com/blog/post/4)
+- [multiline comments in bash](https://stackoverflow.com/questions/43158140/way-to-create-multiline-comments-in-bash)
 - [set a variable with a username in shell](https://stackoverflow.com/questions/20221707/how-to-save-the-current-user-to-a-variable)
-- [STEFAAN LIPPENS - blog](https://www.stefaanlippens.net/my_bashrc_aliases_profile_and_other_stuff/)
 - [get the name of a script with absolute path](https://stackoverflow.com/questions/192319/how-do-i-know-the-script-file-name-in-a-bash-script)
+- [ronniegnr's blog](http://www.ronniegnr.com/blog/post/4)
+- [STEFAAN LIPPENS - blog](https://www.stefaanlippens.net/my_bashrc_aliases_profile_and_other_stuff/)
 
 That's all --
