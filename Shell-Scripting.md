@@ -65,9 +65,9 @@ sudo chmod +x /etc/profile.d/setting.sh
 ```
 Execution can be done in manys --
 
-1. for current session --
+1. **_for current session_** --
 ```
-sudo /etc/profile.d/setting.sh
+. /etc/profile.d/setting.sh
 ```
 It shows the following out when run the above command on my terminal where ```<username>``` is the real username of my unix pc --
 ```
@@ -77,7 +77,7 @@ Loading <username>'s settings from /etc/profile.d/settings.sh ...
 ```
 The execution will be terminated as soon as the current terminal exit by the user. So, user will not get anything from **_/etc/profile.d/setting.sh_** after that.
 
-2. for all session
+2. **_for all session_**
 - to execute for all other terminal we have to open **_~/.bashrc_** --
 ```
 sudo subl ~/.bashrc
@@ -85,7 +85,7 @@ sudo subl ~/.bashrc
 - Now append following lines of code to **_~/.bashrc_** --
 ```
 # execute user's settings
-source /etc/profile.d/settings.sh
+source . /etc/profile.d/settings.sh
 ```
 Now logout and login to you Unix (in my case Linux). A new terminal shows following output at top of the window like where ```<username>``` is the real username of your unix pc --
 ```
