@@ -6,7 +6,7 @@ Table of contents
 - [Prerequisites](https://github.com/engrjislam/settings/wiki/Shell-Scripting#prerequisites)
 - [Creating shell file](https://github.com/engrjislam/settings/wiki/Shell-Scripting#creating-shell-file)
 - [Executing shell file](https://github.com/engrjislam/settings/wiki/Shell-Scripting#executing-shell-file)
-- [Referances](https://github.com/engrjislam/settings/wiki/Shell-Scripting#referances)
+- [References](https://github.com/engrjislam/settings/wiki/Shell-Scripting#references)
 
 Prerequisites
 -------------
@@ -93,7 +93,7 @@ Now logout and login to you Unix (in my case Linux). A new terminal shows follow
 Loading <username>'s settings from /etc/profile.d/settings.sh ...
 ----------------------------------------------------------------
 ``` 
-Referances
+References
 ----------
 - [Multiline comments in bash](https://stackoverflow.com/questions/43158140/way-to-create-multiline-comments-in-bash)
 - [Set a variable with a username in shell](https://stackoverflow.com/questions/20221707/how-to-save-the-current-user-to-a-variable)
