@@ -9,3 +9,4 @@ Table of contents
   - [Deloying Python Flask Web App in Heroku](https://github.com/engrjislam/pythonflaskheroku/wiki/Deploying-python-web-application)
   - [Working with multi-branch in heroku](https://github.com/engrjislam/pythonflaskheroku/wiki/Working-with-multi-branch-in-heroku)
   - [Aligning remote repositories along with local's](https://github.com/engrjislam/pythonflaskheroku/wiki/Aligning-remote-repositories-along-with-local's)
+* [Shell Scripting](https://github.com/engrjislam/settings/wiki/Shell-Scripting)
