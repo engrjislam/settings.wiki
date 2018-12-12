@@ -10,3 +10,4 @@ Table of contents
   - [Working with multi-branch in heroku](https://github.com/engrjislam/pythonflaskheroku/wiki/Working-with-multi-branch-in-heroku)
   - [Aligning remote repositories along with local's](https://github.com/engrjislam/pythonflaskheroku/wiki/Aligning-remote-repositories-along-with-local's)
 * [Shell Scripting](https://github.com/engrjislam/settings/wiki/Shell-Scripting)
+* [Git Basic](https://github.com/engrjislam/settings/wiki/Git-Basic)
