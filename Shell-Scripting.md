@@ -1,5 +1,5 @@
 # How to execute a shell script?
-Shell is a power scripting language supported in most modern operating languages like Linux, Mac OS. All programmers has his own way for betterment of his own ststem settings for future aspects. I have also my own system settings for **_`aliases and environment settings`_**. This page will show how to create a shell file and execute it. Let's get started ...
+Shell is a power scripting language that supported in most modern operating systems like Linux, Mac OS. All programmers has his own way for betterment of his own ststem settings for future aspects. I have also my own system settings for **_`aliases and environment settings`_**. This page will show how to create a shell file and execute it. Let's get started ...
 
 Table of contents
 -----------------
