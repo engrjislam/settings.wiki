@@ -47,7 +47,7 @@ echo "-----------------------------------------------------------"
 ```
 Here --
 
-- **_#_** = holds a single line command
+- **_#_** = holds a single line comment
 - : ' ' = multiline comments -- there is need of a space between : and '. all in ' and ' are multiline comments
 - username = the owner of the computer
 - script = path of the file
