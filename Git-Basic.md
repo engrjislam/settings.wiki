@@ -21,10 +21,13 @@ The very first step is to create a new repository to github account.
     cd pisensors
 
 ##### New repository
+To set your account's default identity (omit --global to set the identity only in this repository)
 
     echo "# pisensors" >> README.md
     git init
     git add README.md
+    git config --global user.email "you@example.com"
+    git config --global user.name "Your Name"
     git commit -m "first commit"
     git remote add origin https://github.com/engrjislam/pisensors.git
     git push -u origin master
