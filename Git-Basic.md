@@ -20,29 +20,41 @@ The very first step is to create a new repository to github account.
     mkdir pisensors
     cd pisensors
 
-##### New repository
-To set your account's default identity (omit --global to set the identity only in this repository)
+##### Git basic commands
 
-    echo "# pisensors" >> README.md
-    git init
-    git add README.md
-    git config --global user.email "you@example.com"
-    git config --global user.name "Your Name"
-    git commit -m "first commit"
-    git remote add origin https://github.com/engrjislam/pisensors.git
-    git push -u origin master
+  - New repository:
 
-##### Existing repository
+        git init
+        git config --global user.email "engr.jislam@gmail.com"
+        git config --global user.name "Johirul Islam"
+      
+    To set your account's default identity (omit --global to set the identity only in this repository)
 
-    git remote add origin https://github.com/engrjislam/pisensors.git
-    git push -u origin master
+##### Git common commands for new and old repository
 
-##### Author setting
+  - Creating file:
+ 
+        echo "# pisensors" >> README.md
 
-    git config --global user.email "engr.jislam@gmail.com"
-    git config --global user.name "Johirul Islam"
+  - Adding changes
 
-> N.B: push command requires the github credentials (username/email and password).
+        git add README.md
+
+  - Committing changes 
+ 
+        git commit -m "first commit"
+
+  - Add remote repository
+
+        git remote add origin https://github.com/engrjislam/pisensors.git
+
+  - Push on a branch
+
+        git push -u origin master
+    
+    Replace branch name from `master` to your preferraname
+
+    > N.B: push command requires the github credentials (username/email and password).
 
 Conclusion
 ----------
