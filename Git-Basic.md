@@ -21,6 +21,9 @@ The very first step is to create a new repository to github account.
     cd pisensors
 
 ##### Git basic commands
+Before playing with Git make sure weather the software/application is installed or not. There may have several ways and recommendations to check this but I personally try do so with checking the version of that application. For git it is:  
+
+    git version
 
   - New repository:
 
