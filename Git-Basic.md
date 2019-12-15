@@ -32,13 +32,22 @@ The very first step is to create a new repository to github account.
 
 ##### Git common commands for new and old repository
 
+  - Checking status:
+
+        git status
+
   - Creating file:
  
         echo "# pisensors" >> README.md
 
-  - Adding changes
+  - Adding changes:
 
-        git add README.md
+        git add file1 [file2]
+        git add directory1 [directory2]
+
+    put `.` to add all changes made at the current working directory.
+       
+        git add .
 
   - Committing changes 
  
@@ -52,7 +61,7 @@ The very first step is to create a new repository to github account.
 
         git push -u origin master
     
-    Replace branch name from `master` to your preferraname
+    Replace branch name from `master` to your preferred branch name.
 
     > N.B: push command requires the github credentials (username/email and password).
 
