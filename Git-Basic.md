@@ -25,13 +25,15 @@ Before playing with Git make sure weather the software/application is installed 
 
     git version
 
-  - New repository:
+  - Creating new repository:
 
         git init
         git config --global user.email "engr.jislam@gmail.com"
         git config --global user.name "Johirul Islam"
       
-    To set your account's default identity (omit --global to set the identity only in this repository)
+    To set your account's default identity (omit --global to set the identity only in this repository). Now, let's add remote repository
+
+        git remote add origin https://github.com/engrjislam/pisensors.git
 
 ##### Git common commands for new and old repository
 
@@ -55,10 +57,6 @@ Before playing with Git make sure weather the software/application is installed 
   - Committing changes 
  
         git commit -m "first commit"
-
-  - Add remote repository
-
-        git remote add origin https://github.com/engrjislam/pisensors.git
 
   - Push on a branch
 
