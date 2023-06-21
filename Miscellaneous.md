@@ -11,3 +11,4 @@ Table of contents
   - [Aligning remote repositories along with local's](https://github.com/engrjislam/pythonflaskheroku/wiki/Aligning-remote-repositories-along-with-local's)
 * [Shell Scripting](https://github.com/engrjislam/settings/wiki/Shell-Scripting)
 * [Git Basic](https://github.com/engrjislam/settings/wiki/Git-Basic)
+* [Gitting without password](https://github.com/engrjislam/settings/wiki/Gitting-without-password)
