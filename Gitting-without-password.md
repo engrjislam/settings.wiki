@@ -37,11 +37,20 @@ ssh -T git@github.com
 #### help: [youtube](https://youtu.be/J1BCa0N7Z7c?t=338)
 ```
 # credential for -- git@github.com:<git_username>
-User git
-Hostname github.com
-PreferredAuthentications publickey
-IdentityFile ~/.ssh/<machine_id>_git_pass
-IdentitiesOnly yes
+Host github.com
+  User git
+  Hostname github.com
+  #PreferredAuthentications publickey
+  IdentityFile ~/.ssh/<machine_id>_git_pass
+  IdentitiesOnly yes
+
+# credential for -- git@gitlab.local:devops
+Host gitlab.local
+  User git
+  Hostname gitlab.local
+  #PreferredAuthentications publickey
+  IdentityFile ~/.ssh/id_ed25519
+  IdentitiesOnly yes
 ```
 
 ### execute git commands -- clone, commit, pull, push 
