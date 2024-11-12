@@ -55,7 +55,7 @@ Host gitlab.local
 
 ### execute git commands -- clone, commit, pull, push 
 ```
-git clone git@github.com:<git_username>/<GITHUB_REPO>
+git clone git@github.com:<git_username>/<GITHUB_REPO>.git
 git add .
 git config user.email "you@email.com"
 git config user.name "Your Name"
