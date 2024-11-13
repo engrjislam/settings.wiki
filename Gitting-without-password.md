@@ -42,7 +42,7 @@ ssh -T git@github.com
 Host host1                # user-defined hostname
   User <user>             # original -- username
   Hostname <HOST | IP>    # original -- HOST | IP
-  # make sure -- public key added into the server
+  # make sure to add -- public key to the server
   PreferredAuthentications publickey
   IdentityFile ~/.ssh/<private_key>    
   IdentitiesOnly yes
@@ -52,19 +52,11 @@ Host host1                # user-defined hostname
 Host github.com          # HOST | IP
   User git
   Hostname github.com    # HOST | IP
+  # make sure to add -- public key to the server
   #PreferredAuthentications publickey
   IdentityFile ~/.ssh/<private_key_added_in_github>
   IdentitiesOnly yes
 # git clone git@github.com:<git_user>/<repo>.git
-
-# credential for -- git@gitlab.local:devops
-Host gitlab.local
-  User git
-  Hostname gitlab.local
-  #PreferredAuthentications publickey
-  IdentityFile ~/.ssh/id_ed25519
-  IdentitiesOnly yes
-# login with -- ssh gitlab.local
 ```
 
 ### execute git commands -- clone, commit, pull, push 
