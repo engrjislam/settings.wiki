@@ -36,13 +36,26 @@ ssh -T git@github.com
 ### create config (without extension) file at ~/.ssh ... with
 #### help: [youtube](https://youtu.be/J1BCa0N7Z7c?t=338)
 ```
-# credential for -- git@github.com:<git_username>
-Host github.com
-  User git
-  Hostname github.com
-  #PreferredAuthentications publickey
-  IdentityFile ~/.ssh/<machine_id>_git_pass
+# credential for -- <user>@<HOSTNAME | IP>[:<location>]
+# ssh -i ~/.ssh/<private_key> <user>@<HOST | IP>
+# -----------------------------------------------------
+Host host1                # user-defined hostname
+  User <user>             # original -- username
+  Hostname <HOST | IP>    # original -- HOST | IP
+  # make sure -- public key added into the server
+  PreferredAuthentications publickey
+  IdentityFile ~/.ssh/<private_key>    
   IdentitiesOnly yes
+# login with -- ssh host1
+
+# credential for -- git@github.com:<git_user>/<repo>.git
+Host github.com          # HOST | IP
+  User git
+  Hostname github.com    # HOST | IP
+  #PreferredAuthentications publickey
+  IdentityFile ~/.ssh/<private_key_added_in_github>
+  IdentitiesOnly yes
+# git clone git@github.com:<git_user>/<repo>.git
 
 # credential for -- git@gitlab.local:devops
 Host gitlab.local
@@ -51,6 +64,7 @@ Host gitlab.local
   #PreferredAuthentications publickey
   IdentityFile ~/.ssh/id_ed25519
   IdentitiesOnly yes
+# login with -- ssh gitlab.local
 ```
 
 ### execute git commands -- clone, commit, pull, push 
